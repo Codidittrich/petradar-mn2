@@ -1,0 +1,16 @@
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "uvicorn api:app --host 0.0.0.0 --port $PORT",
+    "healthcheckPath": "/health",
+    "restartPolicyType": "ON_FAILURE"
+  },
+  "variables": {
+    "USER_AGENT": "PetRadarMN/1.0 (contact: codidittrich@skyviewdronemn.com)",
+    "DEFAULT_CITY": "Owatonna, Minnesota",
+    "GEOCODER_EMAIL": "codidittrich@skyviewdronemn.com",
+    "REFRESH_TOKEN": "letmein"
+  }
+}
